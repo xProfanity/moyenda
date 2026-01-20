@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "Moyenda App Store",
   description:
     "Moyenda is a brand presented with silhouette feet for the homies.",
+  icons: {
+    icon: "/public/logo.png",
+  },
 };
 
 export default function RootLayout({
